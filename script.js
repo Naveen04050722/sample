@@ -6,20 +6,14 @@
 (function () {
   'use strict';
 
-  /* ══════════════════════════════════════════════════════════
-     CONFIG — change these two values and the whole site updates.
-     ══════════════════════════════════════════════════════════ */
   const CONFIG = {
     githubUsername: 'Naveen04050722',
-    // Optional: set a specific repo for the notes link, e.g. 'hacking-notes'
     githubRepo: ''
   };
 
-  /* Apply GitHub username everywhere it appears */
   function syncGithubLinks() {
     const user = CONFIG.githubUsername;
-    if (!user || user === 'GITHUB_USERNAME') return; // leave placeholders intact
-
+    if (!user || user === 'GITHUB_USERNAME') return;
     document.querySelectorAll('a[href*="GITHUB_USERNAME"]').forEach(function (a) {
       const isRepoLink = CONFIG.githubRepo && a.dataset.repo === 'true';
       a.href = isRepoLink
@@ -33,7 +27,6 @@
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ───────── Theme ───────── */
   var THEME_KEY = 'nn-theme';
   var themeBtn = document.getElementById('themeToggle');
 
@@ -54,11 +47,10 @@
     themeBtn.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
-      try { localStorage.setItem(THEME_KEY, next); } catch (e) { /* storage blocked */ }
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
     });
   }
 
-  /* ───────── Mobile nav ───────── */
   var menuToggle = document.getElementById('menuToggle');
   var navLinks = document.getElementById('navLinks');
 
@@ -82,7 +74,6 @@
     });
   }
 
-  /* ───────── Progress bar ───────── */
   var progressBar = document.getElementById('progressBar');
   function updateProgress() {
     if (!progressBar) return;
@@ -98,7 +89,6 @@
   }, { passive: true });
   updateProgress();
 
-  /* ───────── Scroll-spy ───────── */
   var sections = [].slice.call(document.querySelectorAll('main section[id]'));
   var anchors = [].slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
 
@@ -118,14 +108,14 @@
     sections.forEach(function (s) { spy.observe(s); });
   }
 
-  /* ───────── Typed headline ───────── */
   var typedEl = document.getElementById('typed');
   var phrases = [
     'SOC Analyst L1',
+    'Jr. Penetration Tester',
+    'Red Team · Purple Team',
     'SIEM · Splunk · Wazuh',
-    'Vulnerability Assessment & VAPT',
-    'Threat detection & incident response',
-    'CTF player · 25 machines rooted'
+    '70+ CTF machines rooted',
+    'Wazuh EDR · 6 IR reports'
   ];
 
   if (typedEl) {
@@ -154,7 +144,6 @@
     }
   }
 
-  /* ───────── Counters + meters ───────── */
   function animateCount(el) {
     var target = parseInt(el.getAttribute('data-count'), 10);
     if (isNaN(target)) return;
@@ -189,10 +178,10 @@
     counters.forEach(animateCount);
   }
 
-  /* ───────── Reveal on scroll ───────── */
   var revealTargets = document.querySelectorAll(
     '.section-head, .about-grid, .skill-card, .timeline-item, .project-card, ' +
-    '.note-card, .cred, .role-card, .education-card, .contact-card, .repo-strip, .ctf-board'
+    '.note-card, .cred, .role-card, .education-card, .contact-card, .repo-strip, ' +
+    '.ctf-board, .ctf-detect, .dev-strip'
   );
 
   if ('IntersectionObserver' in window && !reduceMotion) {
@@ -211,7 +200,6 @@
     });
   }
 
-  /* ───────── Footer year ───────── */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
