@@ -1,39 +1,19 @@
 # Nallabothula Naveen Babu — Security Portfolio
 
-A SOC-console styled portfolio for a **SOC Analyst L1 / Cybersecurity Analyst** profile. Pure HTML + CSS + vanilla JS: no build step, no dependencies, no frameworks.
+A SOC-console / hacker-professional portfolio for **SOC Analyst L1 + Jr. Penetration Tester / Red Team**.
+Pure HTML + CSS + vanilla JS. No build step, no frameworks, no API keys.
 
-> **Live site:** `https://Naveen04050722.github.io/<repo>/`
+> **Live site:** `https://naveen04050722.github.io/naveen-portfolio/`
 
----
-
-## ⚠️ One edit before you publish
-
-GitHub username was not supplied, so `Naveen04050722` is a placeholder in **two places**:
-
-**1. `script.js` (recommended — updates every link at once)**
-
-```js
-const CONFIG = {
-  githubUsername: 'Naveen04050722',   // ← change this
-  githubRepo: ''                            // optional, e.g. 'hacking-notes'
-};
-```
-
-**2. Or find/replace `Naveen04050722` directly in `index.html`** (5 occurrences).
-
-If `CONFIG.githubUsername` is left as the placeholder, the script leaves the HTML untouched — so either method works, but not both.
 
 ---
 
-## Files
+## Positioning
 
-```
-index.html                      Markup — 10 sections, semantic, accessible
-style.css                       Design tokens → components → responsive
-script.js                       Config, theme, nav, typed text, counters, reveal
-assets/hacker-profile.jpg       Profile image — replace with your photo
-assets/Nallabothula_Naveen_Babu_Resume.pdf    ← ADD THIS (button is wired to it)
-```
+- **Primary targets:** SOC Analyst L1 · Jr. Penetration Tester
+- **Secondary:** Red Team · VAPT · Purple Team
+- **Approach:** purple team — attack to detect, detect to attack
+- **Proof:** 70+ CTF machines rooted · 6 Wazuh IR reports · VAPT with PoCs
 
 ---
 
@@ -41,67 +21,69 @@ assets/Nallabothula_Naveen_Babu_Resume.pdf    ← ADD THIS (button is wired to i
 
 | # | Section | Purpose |
 |---|---|---|
-| — | Hero | Status bar, typed headline, live SOC alert console, 4 animated metrics |
-| 01 | About | Narrative + `profile.json` code panel |
-| 02 | Skills | 6 capability cards with proficiency meters |
-| 03 | Experience | HackerSchool CSP + 3 internships (timeline) |
-| 04 | Projects | **Wazuh EDR** (featured), Splunk SIEM, Linux CTF build, honeypot, VAPT |
-| 05 | CTF | 70+ machines completed, 5 attack-chain breakdowns, platform list |
-| 06 | Notes | 6 hacking-notes categories → GitHub |
-| 07 | Credentials | HackerSchool CSP, Google, Udemy, CEH, labs |
+| — | Hero | Status bar, typed headline, Wazuh alert console, 4 metrics |
+| 01 | About | Purple-team narrative + `profile.json` panel |
+| 02 | Skills | Blue, Offensive, SIEM, Systems, Scripting, Competencies + currently developing |
+| 03 | Experience | HackerSchool CSP + 3 internships with dates |
+| 04 | Projects | **Wazuh SIEM/EDR (flagship)**, Splunk, Ubuntu CTF, VAPT, honeypot |
+| 05 | CTF | 70+ rooted, attack→detection mapping, platforms |
+| 06 | Notes | 6 hacking-notes categories → live notes site |
+| 07 | Credentials | CSP, Google, Udemy, CEH, labs |
 | 08 | Education | B.Tech CSE, 85% |
-| 09 | Roles | All 9 target job titles, SOC flagged as primary |
-| 10 | Contact | Email, phone, GitHub, location |
+| 09 | Roles | 12 roles, two primary, Blue/Red/Purple badges |
+| 10 | Contact | Email, phone, LinkedIn, Hyderabad, 24/7 shift availability |
 
 ---
 
 ## Features
 
-- **Dark / light theme** — toggle in the header, saved to `localStorage`, defaults to the OS preference.
-- **Typed headline** — cycles through 5 role phrases; static text when `prefers-reduced-motion` is set.
-- **Animated counters** — metrics and the CTF total count up on first scroll into view.
-- **Live alert console** — Wazuh-style alert rows (HIGH / MED / LOW) in the hero.
-- **CTF board** — root/user legend plus per-machine attack-chain rows.
-- **Role matrix** — 9 job titles, each with a one-line justification; SOC marked *Primary target*.
-- **Scroll-spy nav**, scroll-progress bar, reveal-on-scroll.
-- **SEO** — `meta description`, `keywords` with all 9 role titles, Open Graph tags.
-- **Accessible** — focus rings, `aria-expanded`, `prefers-reduced-motion`, keyboard `Esc` closes menu.
+- **Chatbot** — static assistant, no API key. Quick questions + free text.
+- **Dark / light theme** — saved to `localStorage`.
+- **Typed headline** — cycles SOC L1, Jr. Pentester, Red/Purple Team, SIEM, CTF, Wazuh.
+- **Animated counters** — 70 CTF, 6 IR reports, 4 internships, 12 roles.
+- **CTF attack→detection mapping** — shows detection relevance for each attack type.
+- **Role track badges** — Blue / Red / Purple.
+- **Scroll-spy nav**, progress bar, reveal-on-scroll.
+- **Accessible** — focus rings, `aria-expanded`, `aria-live`, Escape closes chat/nav.
+- **Reduced motion** supported.
 
 ---
 
 ## Run locally
 
-Open `index.html` in a browser, or use the VS Code **Live Server** extension.
+Open `index.html` in a browser, or use VS Code Live Server.
 
 ## Publish on GitHub Pages
 
 ```bash
 git init
 git add .
-git commit -m "Portfolio: SOC analyst profile"
+git commit -m "Portfolio: purple-team SOC + red team"
 git branch -M main
-git remote add origin https://github.com/Naveen04050722/Naveen04050722.github.io.git
+git remote add origin https://github.com/Naveen04050722/naveen-portfolio.git
 git push -u origin main
-```
-
-Then **Settings → Pages → Deploy from a branch → `main` → `/ (root)`**.
-
-> Tip: name the repo `<username>.github.io` and the site serves at the root domain with no subpath.
 
 ---
 
-## Before you publish — checklist
+## 6. Hacker mindset + professional — what I changed in tone
 
-- [ ] Set `githubUsername` in `script.js`
-- [ ] Add `assets/Nallabothula_Naveen_Babu_Resume.pdf`
-- [ ] Replace `assets/hacker-profile.jpg` with a real headshot
-- [ ] Update the CTF machine count (`data-count="70"` in the hero metric and CTF board) to your true number
-- [ ] Adjust the proficiency meters (`style="--v:88%"`) if you want them more conservative
-- [ ] Add LinkedIn if you have one
-- [ ] Add `og:image` for rich link previews
+| Element | Hacker-professional touch |
+|---|---|
+| Hero console | Real Wazuh rule IDs (`100101`, `92057`), `T1059.001`, MITRE mapping |
+| Typed line | `$` prompt, caret, terminal phrases |
+| CTF section | `PWNED` badges, `// ATTACK → DETECTION MAPPING`, code-style `find / -perm -4000` |
+| Notes | `// KNOWLEDGE BASE`, `▸` bullets, mono tags |
+| Roles | `Primary · Blue` / `Primary · Red`, track badges |
+| Chatbot | `// portfolio bot · online`, terminal header, typing dots |
+| Marquee | `70+ CTF MACHINES`, `PURPLE TEAM`, `MITRE ATT&CK` |
+| Theme | Dark SOC console by default, light mode available |
+
+It stays **recruiter-safe**: every hacker-style element is backed by evidence — rule IDs, IR reports, CTF count, GitHub repo, notes site — so HR reads it as "hands-on analyst" rather than "just styling."
 
 ---
 
-## Content disclaimer
+If you want, I can also generate:
+- a **compact `assets/README`** for the resume PDF folder,
+- a **LinkedIn headline + About section** matching this exact purple-team positioning,
+- or **3 interview talking points** from the Wazuh lab (rule 100101, rule 92057, rule 92032 false positive) that HR/technical interviewers will ask about.
 
-All exploitation and testing described on this site was performed in **authorised lab environments**, on CTF platforms (Hack The Box, TryHackMe, PicoCTF), or on **self-owned infrastructure**. Nothing here represents unauthorised access to any system.
