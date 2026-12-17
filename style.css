@@ -747,6 +747,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   width: 9px; height: 9px; border-radius: 50%;
   background: var(--red); box-shadow: 0 0 0 2px var(--bg);
 }
+.chat-fab img { width: 28px; height: 28px; object-fit: cover; border-radius: 50%; display: block; }
 
 .chat-panel {
   position: fixed; right: 1.1rem; bottom: 4.4rem; z-index: 119;
@@ -852,13 +853,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .chat-form button:hover { background: var(--accent-2); }
 
-/* ───────── Reveal ───────── */
 @media (prefers-reduced-motion: no-preference) {
   .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s var(--ease), transform .55s var(--ease); }
   .reveal.is-visible { opacity: 1; transform: none; }
 }
 
-/* ───────── Responsive ───────── */
 @media (max-width: 1040px) {
   .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
   .hero-visual { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: start; }
